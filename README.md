@@ -13,12 +13,12 @@
 ## 🗿 Sobre mí
 
 <div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=550&lines=Lead+AI+Engineer+%26+Backend+Tech+Lead;AI+Agents+%7C+RAG+%7C+MCP+Ecosystem;Python+(FastAPI%2C+Django)+%26+C%23%2F.NET;Software+Architecture+%26+Team+Leadership" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=580&lines=Senior+Backend+%26+AI+Engineer;AI+Agents+%7C+RAG+%7C+MCP+Ecosystem;Python+(FastAPI%2C+Django)+%26+C%23%2F.NET;Resilient+APIs+%26+Applied+AI" alt="Typing SVG" />
 </div>
 
-### 🤖 **Lead AI Engineer & Backend Tech Lead**
+### 🤖 **Senior Backend & AI Engineer**
 
-Ingeniero Backend y Líder Técnico enfocado en **IA aplicada y sistemas agénticos**. Combino el liderazgo técnico de equipos con el diseño de arquitecturas de software escalables en **Python** (FastAPI, Django REST Framework) y **C#/.NET**. Especializado en la construcción de **agentes de IA con arquitecturas RAG, Model Context Protocol (MCP)** e integración de LLMs en flujos de producción.
+Ingeniero Backend Senior e IA con **8+ años** construyendo sistemas empresariales en **Python** (FastAPI, Django REST Framework) y **C#/.NET**, con foco reciente en **IA aplicada, arquitecturas RAG y agentes de IA**. Especializado en servicios backend resilientes, diseño de APIs escalables e integraciones modernas con **LLMs y Model Context Protocol (MCP)**.
 
 ---
 
@@ -29,19 +29,19 @@ Ingeniero Backend y Líder Técnico enfocado en **IA aplicada y sistemas agénti
 <td width="50%">
 
 ### 🤖 Applied AI & Agents
-- **AI Agents & Tool Use**: Protocolo MCP, automatización agéntica y runbooks
-- **RAG (Retrieval-Augmented Generation)**: Control de alucinaciones y trazabilidad
-- **LLM Integrations**: Claude API, OpenAI, Anthropic tool schemas
-- **Evaluación de Sistemas de IA**: Calidad de retrieval y métricas
+- **AI Agents & Tool Use**: Protocolo MCP, automatización agéntica y control de herramientas
+- **RAG (Retrieval-Augmented Generation)**: Control de alucinaciones y respuestas trazables
+- **LLM Integrations**: Claude API, Claude Code y flujos de producción
+- **Evaluación de Sistemas de IA**: Calidad de retrieval y precisión
 
 </td>
 <td width="50%">
 
-### 🌐 Backend, Arquitectura & Liderazgo
-- **Python**: FastAPI, Django REST Framework, Clean Architecture
+### 🌐 Backend, Arquitectura & Calidad
+- **Python**: Django REST Framework, FastAPI, arquitectura en capas
 - **C# / .NET**: .NET 6 / .NET 8, microservicios e integraciones críticas
-- **Liderazgo Técnico**: Mentoring de equipo, code reviews, gobernanza arquitectónica
-- **SaaS & Multi-tenant**: Plataformas escalables e integración con ERPs/Sistemas terceros
+- **SaaS & Multi-tenant**: Plataformas escalables e integración con ERPs y facturación electrónica
+- **Mentoría & Estándares**: Code reviews, gobierno arquitectónico y mentoring técnico
 
 </td>
 </tr>
@@ -53,7 +53,7 @@ Ingeniero Backend y Líder Técnico enfocado en **IA aplicada y sistemas agénti
 
 <div align="center">
 
-### 🤖 **Applied AI & Ecosystem**
+### 🤖 **Applied AI & Backend**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
@@ -78,11 +78,10 @@ Ingeniero Backend y Líder Técnico enfocado en **IA aplicada y sistemas agénti
 
 ## 🌟 Proyectos Destacados
 
-- **[specloop](https://github.com/SebassContreras/specloop)**: Plugin para Claude Code que estructura documentación de proyectos (roadmap/specs) mediante Q&A guiado y orquesta un bucle de tareas agénticas autónomas.
-- **[pwa-nav](https://github.com/SebassContreras/pwa-nav)**: Puente CLI + MCP para QA web automatizado y navegación asistida en entornos login-walled usando snapshots de accesibilidad en JSON.
-- **[drf-tool-schema](https://github.com/SebassContreras/drf-tool-schema)**: Convierte serializadores de Django REST Framework en esquemas JSON de function calling para OpenAI y Anthropic.
 - **[spectrace](https://github.com/SebassContreras/spectrace)**: Trazabilidad de especificaciones para coding agents de IA: entrevistas en lenguaje natural convertidas en requerimientos, diseño y tareas verificables.
-- **[hermes](https://github.com/SebassContreras/hermes)**: Entorno y herramientas para alojar agentes de IA, skills y configuraciones para el ecosistema Nous Hermes.
+- **[agentry](https://github.com/SebassContreras/agentry)**: Contratos y playbooks pragmáticos para agentes de código con mínima fricción.
+- **[browser-nav](https://github.com/SebassContreras/browser-nav)**: CLI + puente de snapshots de accesibilidad para QA web y navegación asistida en sitios con login.
+- **[hermes](https://github.com/SebassContreras/hermes)**: Workspace para alojar agentes de IA, skills, runbooks y herramientas del ecosistema Nous Hermes.
 
 ---
 
@@ -94,24 +93,19 @@ Ingeniero Backend y Líder Técnico enfocado en **IA aplicada y sistemas agénti
 graph TD
     A[Sebastian Contreras] --> B[Applied AI & Agents]
     A --> C[Backend Architecture]
-    A --> D[Technical Leadership]
-    A --> E[Fullstack & Tooling]
-    
+    A --> D[Fullstack & Tooling]
+
     B --> B1[Model Context Protocol - MCP]
     B --> B2[RAG & Hallucination Control]
-    B --> B3[AI Agents & Function Calling]
-    
-    C --> C1[Python - FastAPI / Django]
+    B --> B3[AI Agents & Tool Use]
+
+    C --> C1[Python - Django / FastAPI]
     C --> C2[C# / .NET Microservices]
-    C --> C3[Multi-tenant SaaS]
-    
-    D --> D1[Team Mentoring & Reviews]
-    D --> D2[Architectural Governance]
-    D --> D3[Delivery Standards]
-    
-    E --> E1[Next.js & React]
-    E --> E2[CLI & Automation Bridges]
-    E --> E3[Docker & Cloud Infrastructure]
+    C --> C3[Multi-tenant SaaS & APIs]
+
+    D --> D1[Next.js & React]
+    D --> D2[CLI & Automation Tooling]
+    D --> D3[Code Reviews & Standards]
 ```
 
 </div>
